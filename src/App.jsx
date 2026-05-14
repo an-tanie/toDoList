@@ -26,6 +26,8 @@ function App() {
 
   return (
     <>
+    <section className='flex justify-center p-8'>
+    <div className='bg-[#bcddeb] p-10 px-16 flex flex-col w-120 gap-10 rounded-2xl text-white'>
     <Form 
       onAdd={(newToDo)=>{
         setTodos([
@@ -38,7 +40,7 @@ function App() {
         ])
       }}
     />
-    <ul>
+    <ul className=' flex flex-col gap-2'>
       {
         todos.map((e)=><Item 
           key={e.id}
@@ -65,6 +67,8 @@ function App() {
         setTodos(todos.filter((t)=>!t.completed))
       }}
     />
+    </div>
+    </section>
     </>
   )
 }
